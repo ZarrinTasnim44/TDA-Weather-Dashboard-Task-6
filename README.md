@@ -39,6 +39,8 @@ API Setup
 Add your OpenWeather API key in js/app.js:
 
 const apiKey = "YOUR_API_KEY_HERE";
-Author
 
+The repository initially triggered a security alert due to an exposed API key. I revoked the key, removed it from the source code, and resolved all security incidents.
+
+Author
 Zarrin Tasnim
